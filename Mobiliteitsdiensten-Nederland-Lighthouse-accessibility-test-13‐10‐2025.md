@@ -4,7 +4,7 @@ De website heeft een accessibility van 81. Met 3 main issues die de score naar b
 
 ## De slechte uitkomsten
 * [user-scalable="no"] is gebruikt in de  "viewport" element voor de maximum scale. Hierdoor heb je geen mogelijkheid om te zoomen binnen de pagina. Je kan bij de content "width=device-width gebruiken.
-* De kleuren van de background en foreground hebben niet goeie contrast om de website te lezen. De contrast moet gewijzigd worden in de code.
+* De kleuren van de background en foreground hebben niet goeie contrast om de website te lezen. De contrast moet gewijzigd worden in de code, om het leesbaar te maken voor de gebruiker.
 * De Koptekstelementen staan ​​niet in een aflopende volgorde. De kopteksten slaan een niveau over. Dit kan je oplossen door de headings op een logische volgorde te plaatsen. Je kan dit aanpassen met Margin
 
 <img width="412" height="719" alt="image" src="https://github.com/user-attachments/assets/b715179a-6884-43aa-b2df-5a8c5e7293a1" />
