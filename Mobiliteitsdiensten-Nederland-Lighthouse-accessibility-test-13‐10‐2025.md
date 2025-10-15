@@ -32,3 +32,18 @@ Voor de keyboard navigatie test is van belang dat ik op de website zonder mijn m
 In de foto boven ben ik op de 'Bekijk vacatures' maar ik zie geen duidelijke notatie van dat ik naar de vacatures website ga.
 
 ## Screenreader test
+De schermlezer reageert goed op tabnavigatie. De basis van de toegankelijkheid is dus in orde.
+
+## Interactive elements test
+Wat er al goed is:
+* De site heeft een contactformulier (velden Naam, Email, Bericht, knop “Versturen”) op de homepage en op de contactpagina (zie “Verstuur een bericht”).
+* Er zijn links en menu’s (Home, Vacatures, Contact).
+* Er is gebruik van de LiveChat-widget (“Chat with us”) wat een interactief element is.
+* De pagina gebruikt semantische titels en secties (koppen).
+
+Wat mogelijk een probleem is:
+* De knoppen links hebben geen duidelijke naam vind ik.
+* Invoer velden zonder label
+
+## headings and landmarks test
+De H1 t/m H5 zijn soms niet netjes genest en worden zonder context gebruikt op de website
