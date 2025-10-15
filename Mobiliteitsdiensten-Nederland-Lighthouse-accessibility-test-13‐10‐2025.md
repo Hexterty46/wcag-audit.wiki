@@ -21,8 +21,8 @@ De website heeft een accessibility van 81. Met 3 main issues die de score naar b
 * De html heeft een valide lang attribuut. Dus dat er een van de 47 talen is gekozen.
 * De form element heeft juiste labels. Dit is vooral belangerijk voor de form, dat de screen readers dit goed kunnen lezen.
 * Links hebben een waarneembaar naam. Dit zorgt voor een betere navigatie
-* Lists hebben alleen een <li> element.
-* Binnen de <li> elementen zitten alleen <ul>, <ol>, <menu>
+* Lists hebben alleen een `<li>` element.
+* Binnen de `<li>` elementen zitten alleen `<ul>`, `<ol>`, `<menu>`
 * De plekken waar je interactie op de website kan maken zijn groot en hebben voldoende ruimte.
 * De teksten binnen de alt attribuut zijn kort.
 
